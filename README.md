@@ -15,13 +15,10 @@ Assembly Design
 Thread Modeling
 Mechanical Component Design
 Engineering Drawing
-Rendering
 
 Files Included
 
 DWG Source File
-STEP File
 STL File
 PDF Drawing
-Assembly Images
-Rendered Images
+PNG File
